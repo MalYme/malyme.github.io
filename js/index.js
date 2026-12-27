@@ -7,6 +7,9 @@ function ButtonClick(t){
         case "projects_page_button":
             console.log("project")
             break
+        case "contact_page_button":
+            console.log("contact")
+            break
         default :
             console.log("default")
 
@@ -18,10 +21,13 @@ function ButtonClick(t){
 
 
 
-const header_button_list = document.getElementsByClassName("header_item")
-for (const item in header_button_list) {
+const header_button_list = Array.from(document.getElementsByClassName("header_item"))
 
-    console.log(item)
-    
+for (let index = 0; index < header_button_list.length; index++) {
+    const element = header_button_list[index];
+    element.addEventListener("click",function(){
+
+        ButtonClick(element.id)
+    })
     
 }
