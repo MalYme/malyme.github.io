@@ -35,5 +35,20 @@
 
     #first_section{
         flex-direction: column;
+
     }
+
+    #bio {
+        min-width: 300px;
+        margin-bottom: 20px;
+    }
+
+    #profile_picture_image {
+
+        margin-left: 0px;
+
+    }
+
+
+
 }
