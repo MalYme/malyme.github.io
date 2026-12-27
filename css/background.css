@@ -1,0 +1,20 @@
+
+html{
+    background-color: #0D2D3B;
+    height: 100vh;
+    width: 100vw;
+    margin: 0px;
+    padding: 0px;
+    
+}
+
+body{
+    background-color: #0D2D3B;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    margin: 0px;
+    padding: 0px;
+    flex-direction: column;
+
+}
