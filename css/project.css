@@ -1,0 +1,43 @@
+
+
+#project_zone {
+
+    /* display: flex;    */
+    
+
+}
+
+.project_row{
+    background-color:#C4E4F2;
+    height: 350px;
+    margin: 40px;
+    display: flex;
+    gap: 10px;
+    
+}
+
+.project_case{
+    background-color: #2D9ECF;
+    width: 30%;
+    height: 80%;
+    margin: 40px;
+   
+}
+
+@media only screen and (max-width: 900px) {
+    .project_row{
+        flex-direction: column;
+        height: 1000px;
+    }
+
+    .project_case{
+        width: 90%;
+        margin: 5%;
+        
+        min-height: 100px;
+    }
+
+    #project_zone {
+        flex-direction: column;
+    }
+}
