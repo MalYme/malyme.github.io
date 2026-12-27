@@ -2,10 +2,10 @@
 function ButtonClick(t){
     switch (t){
         case "about_page_buton" :
-            console.log("about")
+            window.open("/index.html",'_self');
             break
         case "projects_page_button":
-            console.log("project")
+            window.open("/html/project.html",'_self');
             break
         case "contact_page_button":
             console.log("contact")
