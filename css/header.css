@@ -37,10 +37,12 @@ header{
 @media only screen and (max-width: 900px) {
 
     .header_item{
-        font-size: 14px;
+        font-size: 10px;
     }
 
     header{
-    gap: 10px;
+    gap: 1px;
+    flex-direction: column;
+    height: auto;
     }
 }
