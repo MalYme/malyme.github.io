@@ -10,6 +10,8 @@ function clickingProjectTitle(title_id){
             break
         case "AlanTuring_title":
             window.open("https://malyme.github.io/AlanTuringLife/")
+        case "MalYmeLife_title":
+            alert("You're already on the site")        
         default :
             console.log("no case for clickingProjectTitle()")
 

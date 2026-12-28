@@ -17,6 +17,8 @@
     margin: 40px;
     display: flex;
    flex-direction: column;
+   border: 1px solid;
+   box-shadow: 10px 10px 5px #0a1f29;
 }
 
 .project_title{
