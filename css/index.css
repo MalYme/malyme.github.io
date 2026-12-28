@@ -91,6 +91,50 @@
 }
 
 
+
+#canon{
+    color: rgb(133, 11, 112);
+    font-size: 30px;
+    display: inline-block;
+    rotate: -3deg;
+}
+
+#LIS{
+    color: rgb(82, 22, 94);
+    font-size: 40px;
+    display: inline-block;
+    margin-left: 10px;
+    rotate: 2deg;
+}
+
+#reaper{
+    color: rgb(57, 134, 46);
+    font-size: 26px;
+    display: inline-block;
+    margin-left: 10px;
+    rotate: -12deg;
+    
+}
+#arturia{
+    color: rgb(25, 228, 218);
+    font-size: 32px;
+    display: inline-block;
+    margin-left: 10px;
+    rotate: -8deg;
+    
+}
+
+#MF{
+    color: rgb(241, 122, 11);
+    font-size: 38px;
+    display: inline-block;
+    margin-left: 10px;
+    rotate: 8deg;
+    transform: scaleX(1.4) translate(30px, -10px);
+}
+
+
+
 @media only screen and (max-width: 900px) {
 
     #first_section{
