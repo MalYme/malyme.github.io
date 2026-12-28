@@ -5,6 +5,8 @@ html{
     width: 100vw;
     margin: 0px;
     padding: 0px;
+
+    
     
 }
 
@@ -17,4 +19,6 @@ body{
     padding: 0px;
     flex-direction: column;
 
+    cursor: url(/assets/image/cursor/pointer.png) 0 0, auto;
 }
+

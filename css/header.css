@@ -19,7 +19,7 @@ header{
     padding: 5px;
     border-radius: 7px;
     font-family: Inter;
-    cursor:pointer;
+    cursor: url(/assets/image/cursor/grab.png) 15 0, pointer;
     user-select: none;
     /* border: 1px solid black; */
     
