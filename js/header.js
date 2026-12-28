@@ -10,6 +10,8 @@ function ButtonClick(t){
         case "contact_page_button":
             console.log("contact")
             break
+        case "github_page_button":
+            window.open("https://github.com/MalYme",'_blank');
         default :
             console.log("default")
 
