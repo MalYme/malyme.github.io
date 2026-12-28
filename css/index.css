@@ -85,6 +85,11 @@
     font-weight: 500;
 }
 
+.bottom_zone{
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
 
 @media only screen and (max-width: 900px) {
 
@@ -126,5 +131,6 @@
         padding-left: 30px;
         font-size: 15px;
     }
+
 
 }
