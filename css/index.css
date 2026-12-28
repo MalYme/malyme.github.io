@@ -104,6 +104,27 @@
 
     }
 
+    .separator{
+        font-size: 40px;
+    }
 
+    .hobby{
+        padding: 30px;
+        min-width: 300px;
+
+    }
+
+    .hobby_p{
+        font-size: 20px;
+    }
+
+    .hobby_title{
+        font-size: 25px;
+    }
+
+    .hobby_list{
+        padding-left: 30px;
+        font-size: 15px;
+    }
 
 }
