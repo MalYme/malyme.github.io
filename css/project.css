@@ -1,14 +1,8 @@
 
 
-#project_zone {
-
-    /* display: flex;    */
-    
-
-}
-
 .project_row{
-    background-color:#C4E4F2;
+    /* background-color:#C4E4F2; */
+    background-color:#0D2D3B;
     height: 350px;
     margin: 40px;
     display: flex;
@@ -18,11 +12,47 @@
 
 .project_case{
     background-color: #2D9ECF;
-    width: 30%;
+    width: 28%;
     height: 80%;
     margin: 40px;
-   
+    display: flex;
+   flex-direction: column;
 }
+
+.project_title{
+    background-color: #267597;
+    margin: 0px;
+    padding-left: 10px;
+    font-family: Inter;
+    font-size: 35px;
+    cursor: pointer;
+
+
+}
+   
+.project_desc{
+    font-family: Inter;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: 500;
+    background-color: #2D9ECF;
+    margin: 0px;
+    
+    
+    
+}
+
+.project_image{
+    height: 100%;
+    background-image: url(/assets/image/projecy_bg/MFG.png);
+    background-size:cover;
+    background-repeat: no-repeat;
+
+    
+}
+
+
+
 
 @media only screen and (max-width: 900px) {
     .project_row{
