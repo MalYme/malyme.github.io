@@ -1,0 +1,53 @@
+
+
+.content_section{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+
+    padding-top: 100px;
+}
+
+
+.contact_section{
+    background-color: #54B1D9;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+
+    margin-left: 100px;
+    margin-right: 100px;
+
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 45px;
+    border-top-left-radius: 45px;
+    border-top-right-radius: 20px;
+}
+
+
+.contact_text{
+    font-family: Inter;
+    font-size: 30px;
+    text-align: center;
+    padding: 10px;
+
+    font-weight: 600;
+
+}
+
+.contact_methode{
+    background-color: #154A60;
+    border-bottom-left-radius: 25px;
+    border-top-left-radius: 25px;
+
+    text-transform: uppercase;
+    padding-left: 20px;
+    
+}
+
+.contact_description{
+    background-color: #1D6686;
+    border-bottom-right-radius: 7px;
+    border-top-right-radius: 7px;
+    
+}
