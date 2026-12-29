@@ -35,17 +35,17 @@
                 
                 
                 <!-- <p class="project_desc">This is a game made for <a href="https://itch.io/jam/the-mfg-gamblers-jam">The MFG Gamblers Jam.</a></p> -->
-                <div class="project_image">MFG.png</div>
+                <div class="project_image" id="img_mfg">MFG.png</div>
                 
 
             </div>
             <div class="project_case">
                 <h1 class="project_title" id="snake_title">Snake Project</h1>
-                <div class="project_image">Snake2.png</div>
+                <div class="project_image" id="img_snake">Snake2.png</div>
             </div>
             <div class="project_case">
                 <h1 class="project_title" id="AlanTuring_title">AlanTuringLife</h1>
-                <div class="project_image">AlanTuring1.png</div>
+                <div class="project_image" id="img_alanturing">AlanTuring1.png</div>
             </div>
         
 
@@ -56,7 +56,7 @@
 
             <div class="project_case">
                 <h1 class="project_title" id="MalYmeLife_title">MalYme Life Website</h1>
-                <div class="project_image">malyme.png</div>
+                <div class="project_image" id="img_malyme">malyme.png</div>
             </div>
             <div class="project_case"></div>
             <div class="project_case"></div>
@@ -72,6 +72,20 @@
 
      <script src="/js/header.js"></script>
      <script src="/js/project.js"></script>
+
+     
+    <dialog id="show_photo">
+        <div id="left_border" class="border">
+            <img src="/assets/image/left_arrow.png" alt="" id="left_arrow"  class="arrow">
+            <h3 id="modal_quit_button">quit</h3>
+        </div>
+        <div id="photo_zone">
+
+        </div>
+        <div id="right_border" class="border">
+            <img src="/assets/image/left_arrow.png" alt="" id="right_arrow" class="arrow">
+        </div>
+    </dialog>
      
 </body>
 </html>
