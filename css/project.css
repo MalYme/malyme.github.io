@@ -52,7 +52,56 @@
     
 }
 
+#show_photo{
+    width: 80%;
+    height: 70%;
+    margin-top: 100px;
+    display: none;
+    padding: 0px;
+    flex-direction: row;
+    
+    
+}
 
+#left_border{
+    background-color: #0D2D3B;
+    width: 10%;
+    
+}
+
+#right_border{
+    background-color: #0D2D3B;
+    width: 10%;
+    
+}
+
+.border{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#photo_zone{
+    width: 80%;
+    background-size:contain;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-color: black;
+}
+
+
+.arrow{
+    
+    width: 8vw;
+    height:15vh;
+    cursor: url(/assets/image/cursor/grab.png) 15 0, pointer;
+
+}
+
+#right_arrow{
+    scale: -1;
+}
 
 
 @media only screen and (max-width: 900px) {
