@@ -52,6 +52,11 @@
     
 }
 
+.project_image:hover{
+   transform: scale(1.1);
+   box-shadow: 10px 10px 20px #530a0a, -10px -10px 20px #700e44,-10px 10px 20px #300fc2, 10px -10px 20px #1ec455;
+}
+
 #show_photo{
     width: 80%;
     height: 70%;
@@ -99,8 +104,19 @@
 
 }
 
+#left_arrow{
+     transform: translateY(-25px);
+}
+
 #right_arrow{
     scale: -1;
+}
+
+#modal_quit_button{
+    width: 50px;
+    transform: translateY(-100px);
+    cursor: url(/assets/image/cursor/grab.png) 15 0, pointer;
+
 }
 
 

@@ -94,8 +94,7 @@ function clickingArrow(arrow_dir){
     modal_load_photo(show_image_current_project,show_image_current)
     
 
-    
-    console.log(show_image_current)
+
 
 }
 
@@ -115,12 +114,12 @@ function add_event_to_arrow(){
 
 function del_event_to_arrow(){
 
-    console.log("test")
+    
     const arrow_list = Array.from(document.getElementsByClassName("arrow"))
 
     for (let index = 0; index < arrow_list.length; index++) {
         const element = arrow_list[index];
-        console.log("venve")
+
         element.removeEventListener("click",clickingArrow)
         
     }
