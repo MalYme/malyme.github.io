@@ -8,7 +8,7 @@ function ButtonClick(t){
             window.open("/html/project.html",'_self');
             break
         case "contact_page_button":
-            console.log("contact")
+            window.open("/html/contact.html",'_self');
             break
         case "github_page_button":
             window.open("https://github.com/MalYme",'_blank');
